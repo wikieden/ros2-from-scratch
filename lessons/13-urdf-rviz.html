@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>第 13 章 · URDF、xacro、robot_state_publisher 与 RViz · 从零学 ROS 2</title>
+<meta name="description" content="机器人长什么样、关节怎么连、每段多重，用什么文件描述？关节转动后，连杆的坐标变换是谁算出来发到 tf 的？RViz 里怎么把机器人&quot;画&quot;出来？">
+<link rel="canonical" href="https://wikieden.github.io/ros2-from-scratch/lessons/13-urdf-rviz.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="第 13 章 · URDF、xacro、robot_state_publisher 与 RViz · 从零学 ROS 2">
+<meta property="og:description" content="机器人长什么样、关节怎么连、每段多重，用什么文件描述？关节转动后，连杆的坐标变换是谁算出来发到 tf 的？RViz 里怎么把机器人&quot;画&quot;出来？">
+<meta property="og:url" content="https://wikieden.github.io/ros2-from-scratch/lessons/13-urdf-rviz.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/ros2-from-scratch/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="第 13 章 · URDF、xacro、robot_state_publisher 与 RViz · 从零学 ROS 2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/ros2-from-scratch/og.png">
+<meta name="twitter:title" content="第 13 章 · URDF、xacro、robot_state_publisher 与 RViz · 从零学 ROS 2">
+<meta name="twitter:description" content="机器人长什么样、关节怎么连、每段多重，用什么文件描述？关节转动后，连杆的坐标变换是谁算出来发到 tf 的？RViz 里怎么把机器人&quot;画&quot;出来？">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
